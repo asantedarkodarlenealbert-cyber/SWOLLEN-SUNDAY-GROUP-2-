@@ -1,0 +1,850 @@
+/* ========================================
+   GLOBAL STYLES
+======================================== */
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    font-family: 'Poppins', sans-serif;
+    background-color: #101014;
+}
+
+img {
+    max-width: 100%;
+}
+
+
+/* ========================================
+   HEADER
+======================================== */
+
+header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    width: 100%;
+    min-height: 85px;
+    padding: 12px 6%;
+    background-color: #101014;
+    gap: 30px;
+    border: 1px solid rgba(216, 181, 106, 0.35);
+}
+
+/* LOGO */
+
+.logo {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 4px;
+    flex-shrink: 0;
+}
+
+.logo h2 {
+    font-family: 'Montserrat', sans-serif;
+    font-size: 28px;
+    font-weight: 800;
+    letter-spacing: 1px;
+    color: #FFFFFF;
+    margin: 0;
+    line-height: 1;
+}
+
+.logo h2::after {
+    content: ".";
+    color: #D8B56A;
+}
+
+.logo h3 {
+    font-family: 'Montserrat', sans-serif;
+    font-size: 9px;
+    font-weight: 500;
+    letter-spacing: 3px;
+    color: #D8B56A;
+    margin: 0;
+    line-height: 1.5;
+}
+
+/* NAVIGATION */
+
+nav ol {
+    display: flex;
+    align-items: center;
+    gap: 30px;
+    list-style: none;
+    margin: 0;
+    padding: 0;
+}
+
+nav li {
+    display: block;
+}
+
+nav li a {
+    position: relative;
+    display: inline-block;
+    text-decoration: none;
+    color: #FFFFFF;
+    font-size: 12px;
+    font-weight: 500;
+    letter-spacing: 1px;
+    padding: 8px 0;
+    transition: color 0.3s ease;
+}
+
+nav li a::after {
+    content: "";
+    position: absolute;
+    left: 0;
+    bottom: 0;
+    width: 0;
+    height: 1px;
+    background-color: #D8B56A;
+    transition: width 0.3s ease;
+}
+
+nav li a:hover {
+    color: #D8B56A;
+}
+
+nav li a:hover::after {
+    width: 100%;
+}
+
+/* EXPLORE BUTTON */
+
+header button {
+    background-color: transparent;
+    color: #FFFFFF;
+    font-family: 'Poppins', sans-serif;
+    font-size: 11px;
+    font-weight: 600;
+    letter-spacing: 2px;
+    padding: 13px 24px;
+    border: 1px solid #D8B56A;
+    border-radius: 3px;
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+
+header button a {
+    text-decoration: none;
+}
+
+
+header button::after {
+    content: " ↗";
+    color: #D8B56A;
+    transition: color 0.3s ease;
+}
+
+header button:hover {
+    background-color: #D8B56A;
+    color: #101014;
+    box-shadow: 0 5px 18px rgba(216, 181, 106, 0.18);
+    transform: translateY(-2px);
+}
+
+header button:hover::after {
+    color: #101014;
+}
+
+header button:focus-visible,
+nav li a:focus-visible {
+    outline: 2px solid #D8B56A;
+    outline-offset: 4px;
+}
+
+
+/* ========================================
+   HERO SECTION
+======================================== */
+
+.hero {
+    min-height: 560px;
+
+    background-image:
+        linear-gradient(rgba(16, 16, 20, 0.55),
+            rgba(16, 16, 20, 0.75)),
+        url("../images/The\ gathering.webp");
+
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: flex-start;
+
+    padding: 70px 8%;
+}
+
+.hero h3:first-child {
+    color: #D8B56A;
+    font-size: 13px;
+    font-weight: 600;
+    letter-spacing: 3px;
+    margin-bottom: 18px;
+}
+
+.hero h1 {
+    color: #FFFFFF;
+    font-family: 'Montserrat', sans-serif;
+    font-size: clamp(32px, 5vw, 55px);
+    font-weight: 800;
+    letter-spacing: 1px;
+    margin: 0;
+    line-height: 1.2;
+    max-width: 900px;
+}
+
+.hero h2 {
+    color: #D8B56A;
+    font-family: 'Montserrat', sans-serif;
+    font-size: 42px;
+    font-weight: 700;
+    letter-spacing: 1px;
+    margin: 8px 0 20px;
+}
+
+.hero p {
+    color: #E0E0E0;
+    font-size: 17px;
+    line-height: 1.8;
+    max-width: 600px;
+    margin: 25px 0 0;
+}
+
+/*MEMORIES SECTION*/
+.memories {
+    background-color: #18181E;
+    padding: 90px 8%;
+    align-items: center;
+    gap: 55px;
+    text-align: center;
+}
+
+.memories h3 {
+    color: #D8B56A;
+    font-size: 12px;
+    font-weight: 600;
+    letter-spacing: 3px;
+    margin: 0 0 18px;
+}
+
+.memories h1 {
+    color: #FFFFFF;
+    font-family: 'Montserrat', sans-serif;
+    font-size: clamp(25px, 3vw, 34px);
+    font-weight: 800;
+    letter-spacing: 0.5px;
+    line-height: 1.3;
+    margin: 0 0 20px;
+}
+
+.memories p {
+    color: #D0D0D0;
+    font-size: 14px;
+    line-height: 1.9;
+    max-width: 550px;
+    text-align: center;
+    margin: 0 auto;
+}
+
+/*taken-images*/
+/* IMAGE GALLERY */
+.taken-images {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 25px;
+    align-items: start;
+}
+
+/* COMMON IMAGE STYLING */
+.taken-images img {
+    width: 100%;
+    border: 1px solid rgba(216, 181, 106, 0.35);
+    border-radius: 12px;
+    display: block;
+    transition: transform 0.4s ease, border-color 0.4s ease;
+    margin-top: 10px;
+}
+
+/* IMAGE 1 */
+.image1 {
+    height: 610px;
+    object-fit: cover;
+    object-position: center;
+}
+
+/* IMAGE 2 */
+.image2 {
+    height: 610px;
+    object-fit: cover;
+    object-position: center;
+
+}
+
+/* IMAGE 3 */
+.image3 {
+    height: 610px;
+    object-fit: cover;
+    object-position: center;
+}
+
+/* IMAGE 4 */
+.image4 {
+    height: 610px;
+    object-fit: contain;
+    object-position: center;
+}
+
+/* HOVER EFFECT */
+.taken-images img:hover {
+    transform: scale(1.025);
+    border-color: #D8B56A;
+}
+
+/*interview section*/
+.interview {
+    background-color: #101014;
+    color: #FFFFFF;
+    padding: 80px 8%;
+    text-align: center;
+}
+
+.interview h3 {
+    color: #D8B56A;
+    letter-spacing: 3px;
+    font-size: 12px;
+    font-weight: 600;
+    margin-bottom: 15px;
+}
+
+.interview h1 {
+    font-family: 'Montserrat', sans-serif;
+    font-size: 32px;
+    margin: 0 0 45px;
+}
+
+.video-container {
+    width: 100%;
+    max-width: 750px;
+    margin: 35px auto 0;
+    border: 1px solid rgba(216, 181, 106, 0.4);
+    border-radius: 8px;
+    overflow: hidden;
+    box-shadow: 0 8px 25px rgba(0, 0, 0, 0.4);
+}
+
+.video-container video {
+    width: 100%;
+    height: 380px;
+    object-fit: cover;
+    display: block;
+}
+
+/**/
+
+.remembrance {
+    min-height: 560px;
+    padding: 90px 8%;
+
+    background-color: #101014;
+    background-image:
+        linear-gradient(rgba(16, 16, 20, 0.45),
+            rgba(16, 16, 20, 0.75)),
+        url("../images/a moment to remember.jpeg");
+
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+
+    color: #FFFFFF;
+    text-align: center;
+
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+
+.remembrance h3 {
+    color: #D8B56A;
+    font-size: 13px;
+    font-weight: 600;
+    letter-spacing: 4px;
+    margin-bottom: 20px;
+}
+
+.remembrance h1 {
+    color: #FFFFFF;
+    font-family: 'Montserrat', sans-serif;
+    font-size: clamp(32px, 5vw, 58px);
+    font-weight: 800;
+    letter-spacing: 1px;
+    line-height: 1.2;
+    margin: 0;
+}
+
+.remembrance p {
+    color: #E0E0E0;
+    font-size: 16px;
+    line-height: 1.9;
+    max-width: 700px;
+    margin: 25px auto 30px;
+}
+
+.remembrance-line {
+    width: 65px;
+    height: 3px;
+    background-color: #D8B56A;
+    border-radius: 5px;
+}
+
+/*FOOTER*/
+.footer {
+    background-color: #101014;
+    padding: 60px 8% 20px;
+    border-top: 1px solid rgba(216, 181, 106, 0.35);
+}
+
+.footer-content {
+    display: grid;
+    grid-template-columns: 2fr 1fr 1fr;
+    gap: 60px;
+    padding-bottom: 40px;
+}
+
+/* FOOTER BRAND */
+
+.footer-brand h2 {
+    color: #FFFFFF;
+    font-family: 'Montserrat', sans-serif;
+    font-size: 28px;
+    font-weight: 800;
+    margin: 0;
+}
+
+.footer-brand h2 span {
+    color: #D8B56A;
+}
+
+.footer-brand h3 {
+    color: #D8B56A;
+    font-family: 'Montserrat', sans-serif;
+    font-size: 9px;
+    letter-spacing: 3px;
+    margin: 5px 0 18px;
+}
+
+.footer-brand p {
+    color: #B8B8B8;
+    font-size: 13px;
+    line-height: 1.8;
+    max-width: 300px;
+}
+
+/* FOOTER HEADINGS */
+
+.footer-links h2,
+.footer-connect h2 {
+    color: #D8B56A;
+    font-family: 'Montserrat', sans-serif;
+    font-size: 13px;
+    letter-spacing: 1.5px;
+    margin: 5px 0 20px;
+}
+
+/* FOOTER LINKS */
+
+.footer ul {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+
+.footer li {
+    margin-bottom: 12px;
+}
+
+.footer a {
+    color: #D0D0D0;
+    font-size: 13px;
+    text-decoration: none;
+    transition: color 0.3s ease;
+}
+
+.footer a:hover {
+    color: #D8B56A;
+}
+
+/* COPYRIGHT */
+
+.footer-bottom {
+    border-top: 1px solid rgba(216, 181, 106, 0.25);
+    padding-top: 20px;
+    text-align: center;
+}
+
+.footer-bottom p {
+    color: #888888;
+    font-size: 11px;
+    margin: 0;
+}
+
+
+/* ========================================
+   RESPONSIVE DESIGN
+======================================== */
+
+/* =====================================
+   RESPONSIVE DESIGN
+===================================== */
+
+/* TABLETS AND SMALL LAPTOPS */
+@media screen and (max-width: 1024px) {
+
+    header {
+        padding: 15px 4%;
+        gap: 20px;
+    }
+
+    nav ol {
+        gap: 18px;
+    }
+
+    nav li a {
+        font-size: 11px;
+    }
+
+    .hero,
+    .memories,
+    .interview,
+    .remembrance,
+    .footer {
+        padding-left: 6%;
+        padding-right: 6%;
+    }
+
+    .taken-images {
+        gap: 18px;
+    }
+
+    .taken-images img {
+        max-width: 100%;
+    }
+
+    .video-container {
+        width: 100%;
+        max-width: 850px;
+    }
+
+    .footer-content {
+        gap: 30px;
+    }
+}
+
+
+/* TABLETS */
+@media screen and (max-width: 768px) {
+
+    /* HEADER */
+
+    header {
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 18px;
+        padding: 20px 4%;
+    }
+
+    .logo {
+        margin-right: auto;
+    }
+
+    nav {
+        order: 3;
+        width: 100%;
+    }
+
+    nav ol {
+        justify-content: center;
+        flex-wrap: wrap;
+        gap: 15px 25px;
+    }
+
+    header button {
+        padding: 11px 20px;
+    }
+
+    /* HERO */
+
+    .hero {
+        min-height: 450px;
+        padding: 70px 6%;
+    }
+
+    .hero h1 {
+        font-size: clamp(32px, 6vw, 48px);
+    }
+
+    .hero p {
+        font-size: 15px;
+    }
+
+    /* MEMORIES */
+
+    .memories {
+        padding: 65px 6%;
+    }
+
+    .memories h1 {
+        font-size: clamp(25px, 4vw, 32px);
+    }
+
+    .taken-images {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 15px;
+    }
+
+    .taken-images img {
+        width: 100%;
+        height: 350px;
+    }
+
+    /* INTERVIEW */
+
+    .interview {
+        padding: 65px 6%;
+    }
+
+    .interview h1 {
+        font-size: clamp(25px, 4vw, 32px);
+    }
+
+    .video-container {
+        width: 100%;
+    }
+
+    .video-container video {
+        width: 100%;
+        height: auto;
+    }
+
+    /* REMEMBRANCE */
+
+    .remembrance {
+        min-height: 450px;
+        padding: 65px 6%;
+    }
+
+    .remembrance h1 {
+        font-size: clamp(30px, 5vw, 45px);
+    }
+
+    .remembrance p {
+        font-size: 15px;
+    }
+
+    /* FOOTER */
+
+    .footer-content {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 35px;
+    }
+
+}
+
+
+/* MOBILE PHONES */
+@media screen and (max-width: 480px) {
+
+    /* HEADER */
+
+    header {
+        flex-direction: column;
+        align-items: center;
+        gap: 18px;
+        padding: 20px 5%;
+    }
+
+    .logo {
+        align-items: center;
+        margin: 0;
+    }
+
+    nav {
+        order: initial;
+        width: 100%;
+    }
+
+    nav ol {
+        justify-content: center;
+        gap: 12px 16px;
+        padding: 0;
+    }
+
+    nav li a {
+        font-size: 10px;
+    }
+
+    header button {
+        padding: 10px 20px;
+    }
+
+    /* HERO */
+
+    .hero {
+        min-height: 400px;
+        padding: 60px 7%;
+    }
+
+    .hero h2 {
+        font-size: 12px;
+    }
+
+    .hero h1 {
+        font-size: clamp(28px, 8vw, 38px);
+        line-height: 1.25;
+    }
+
+    .hero p {
+        font-size: 13px;
+        line-height: 1.8;
+    }
+
+    /* MEMORIES */
+
+    .memories {
+        padding: 55px 6%;
+    }
+
+    .memories h3 {
+        font-size: 11px;
+    }
+
+    .memories h1 {
+        font-size: 24px;
+        line-height: 1.3;
+    }
+
+    .memories p {
+        font-size: 13px;
+        line-height: 1.8;
+    }
+
+    .taken-images {
+        grid-template-columns: 1fr;
+        gap: 18px;
+    }
+
+    .taken-images img {
+        width: 100%;
+        height: auto;
+        aspect-ratio: 4 / 5;
+    }
+
+    /* INTERVIEW */
+
+    .interview {
+        padding: 55px 6%;
+    }
+
+    .interview h3 {
+        font-size: 10px;
+    }
+
+    .interview h1 {
+        font-size: 24px;
+        line-height: 1.3;
+    }
+
+    .interview p {
+        font-size: 13px;
+        line-height: 1.8;
+    }
+
+    .video-container {
+        width: 100%;
+    }
+
+    .video-container video {
+        width: 100%;
+        height: auto;
+    }
+
+    /* REMEMBRANCE */
+
+    .remembrance {
+        min-height: 420px;
+        padding: 60px 7%;
+        background-position: center;
+    }
+
+    .remembrance h3 {
+        font-size: 11px;
+        letter-spacing: 2px;
+    }
+
+    .remembrance h1 {
+        font-size: clamp(27px, 8vw, 36px);
+        line-height: 1.3;
+    }
+
+    .remembrance p {
+        font-size: 13px;
+        line-height: 1.8;
+    }
+
+    /* FOOTER */
+
+    .footer {
+        padding: 45px 7% 20px;
+    }
+
+    .footer-content {
+        grid-template-columns: 1fr;
+        gap: 30px;
+    }
+
+    .footer-brand p {
+        max-width: 100%;
+    }
+
+    .footer-bottom p {
+        font-size: 10px;
+        line-height: 1.7;
+    }
+
+}
+
+
+/* VERY SMALL PHONES */
+@media screen and (max-width: 320px) {
+
+    nav ol {
+        gap: 10px;
+    }
+
+    nav li a {
+        font-size: 9px;
+    }
+
+    .hero h1 {
+        font-size: 27px;
+    }
+
+    .memories h1,
+    .interview h1 {
+        font-size: 21px;
+    }
+
+    .remembrance h1 {
+        font-size: 26px;
+    }
+
+}

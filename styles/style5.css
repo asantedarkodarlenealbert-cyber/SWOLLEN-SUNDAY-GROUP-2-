@@ -1,0 +1,615 @@
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    font-family: 'Poppins', sans-serif;
+    background-color: #101014;
+}
+
+/* =====================================
+   HEADER
+===================================== */
+
+header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    width: 100%;
+    min-height: 85px;
+    padding: 12px 6%;
+    background-color: #101014;
+    gap: 30px;
+    border: 1px solid rgba(216, 181, 106, 0.35);
+}
+
+/* LOGO */
+
+.logo {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 4px;
+    flex-shrink: 0;
+}
+
+.logo h2 {
+    font-family: 'Montserrat', sans-serif;
+    font-size: 28px;
+    font-weight: 800;
+    letter-spacing: 1px;
+    color: #FFFFFF;
+    margin: 0;
+    line-height: 1;
+}
+
+.logo h2::after {
+    content: ".";
+    color: #D8B56A;
+}
+
+.logo h3 {
+    font-family: 'Montserrat', sans-serif;
+    font-size: 9px;
+    font-weight: 500;
+    letter-spacing: 3px;
+    color: #D8B56A;
+    margin: 0;
+    line-height: 1.5;
+}
+
+/* NAVIGATION */
+
+nav ol {
+    display: flex;
+    align-items: center;
+    gap: 30px;
+    list-style: none;
+    margin: 0;
+    padding: 0;
+}
+
+nav li {
+    display: block;
+}
+
+nav li a {
+    position: relative;
+    display: inline-block;
+    text-decoration: none;
+    color: #FFFFFF;
+    font-size: 12px;
+    font-weight: 500;
+    letter-spacing: 1px;
+    padding: 8px 0;
+    transition: color 0.3s ease;
+}
+
+/* NAVIGATION HOVER EFFECT */
+
+nav li a::after {
+    content: "";
+    position: absolute;
+    left: 0;
+    bottom: 0;
+    width: 0;
+    height: 1px;
+    background-color: #D8B56A;
+    transition: width 0.3s ease;
+}
+
+nav li a:hover {
+    color: #D8B56A;
+}
+
+nav li a:hover::after {
+    width: 100%;
+}
+
+/* EXPLORE BUTTON */
+
+header button {
+    background-color: transparent;
+    color: #FFFFFF;
+    font-family: 'Poppins', sans-serif;
+    font-size: 11px;
+    font-weight: 600;
+    letter-spacing: 2px;
+    padding: 13px 24px;
+    border: 1px solid #D8B56A;
+    border-radius: 3px;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    flex-shrink: 0;
+}
+
+header button a {
+    text-decoration: none;
+}
+
+header button::after {
+    content: " ↗";
+    color: #D8B56A;
+    transition: color 0.3s ease;
+}
+
+header button:hover {
+    background-color: #D8B56A;
+    color: #101014;
+    box-shadow: 0 5px 18px rgba(216, 181, 106, 0.18);
+    transform: translateY(-2px);
+}
+
+header button:hover::after {
+    color: #101014;
+}
+
+header button:focus-visible,
+nav li a:focus-visible {
+    outline: 2px solid #D8B56A;
+    outline-offset: 4px;
+}
+
+/* =====================================
+   CONTACT FORM
+===================================== */
+
+.form {
+    background-color: #101014;
+    color: #FFFFFF;
+    padding: 70px 8%;
+}
+
+/* FORM HEADING */
+
+.form-heading {
+    text-align: center;
+    max-width: 650px;
+    margin: 0 auto 40px;
+}
+
+.form-heading h3 {
+    color: #D8B56A;
+    font-size: 12px;
+    font-weight: 500;
+    letter-spacing: 2px;
+    margin-bottom: 15px;
+}
+
+.form-heading h1 {
+    font-family: 'Montserrat', sans-serif;
+    font-size: 32px;
+    font-weight: 700;
+    margin: 0 0 15px;
+}
+
+.form-heading p {
+    color: #C0C0C0;
+    font-size: 14px;
+    line-height: 1.8;
+}
+
+/* FORM */
+
+.form form {
+    max-width: 750px;
+    margin: 0 auto;
+    width: 100%;
+}
+
+.form-row {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 20px;
+}
+
+.form-group {
+    display: flex;
+    flex-direction: column;
+    margin-bottom: 20px;
+    min-width: 0;
+}
+
+.form-group label {
+    font-size: 13px;
+    margin-bottom: 8px;
+    color: #E0E0E0;
+}
+
+/* INPUT FIELDS */
+
+.form-group input,
+.form-group select,
+.form-group textarea {
+    width: 100%;
+    min-width: 0;
+    padding: 13px;
+    background-color: #18181E;
+    color: #FFFFFF;
+    font-family: 'Poppins', sans-serif;
+    font-size: 13px;
+    border: 1px solid #38383F;
+    border-radius: 4px;
+    outline: none;
+}
+
+.form-group input,
+.form-group select {
+    min-height: 48px;
+}
+
+.form-group textarea {
+    resize: vertical;
+    min-height: 130px;
+}
+
+.form-group input::placeholder,
+.form-group textarea::placeholder {
+    color: #888888;
+}
+
+.form-group select option {
+    background-color: #18181E;
+    color: #FFFFFF;
+}
+
+/* FOCUS EFFECT */
+
+.form-group input:focus,
+.form-group select:focus,
+.form-group textarea:focus {
+    border-color: #D8B56A;
+}
+
+/* BUTTON */
+
+.form-button {
+    padding: 13px 25px;
+    background-color: #D8B56A;
+    color: #101014;
+    font-family: 'Poppins', sans-serif;
+    font-size: 12px;
+    font-weight: 600;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+    transition: 0.3s ease;
+}
+
+.form-button span {
+    margin-left: 8px;
+}
+
+.form-button:hover {
+    background-color: #E7BD61;
+}
+
+/* =====================================
+   FOOTER
+===================================== */
+
+.footer {
+    background-color: #101014;
+    padding: 60px 8% 20px;
+    border-top: 1px solid rgba(216, 181, 106, 0.35);
+}
+
+.footer-content {
+    display: grid;
+    grid-template-columns: 2fr 1fr 1fr;
+    gap: 60px;
+    padding-bottom: 40px;
+}
+
+/* FOOTER BRAND */
+
+.footer-brand h2 {
+    color: #FFFFFF;
+    font-family: 'Montserrat', sans-serif;
+    font-size: 28px;
+    font-weight: 800;
+    margin: 0;
+}
+
+.footer-brand h2 span {
+    color: #D8B56A;
+}
+
+.footer-brand h3 {
+    color: #D8B56A;
+    font-family: 'Montserrat', sans-serif;
+    font-size: 9px;
+    letter-spacing: 3px;
+    margin: 5px 0 18px;
+}
+
+.footer-brand p {
+    color: #B8B8B8;
+    font-family: 'Poppins', sans-serif;
+    font-size: 13px;
+    line-height: 1.8;
+    max-width: 300px;
+}
+
+/* FOOTER HEADINGS */
+
+.footer-links h2,
+.footer-connect h2 {
+    color: #D8B56A;
+    font-family: 'Montserrat', sans-serif;
+    font-size: 13px;
+    letter-spacing: 1.5px;
+    margin: 5px 0 20px;
+}
+
+/* FOOTER LINKS */
+
+.footer ul {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+
+.footer li {
+    margin-bottom: 12px;
+}
+
+.footer a {
+    color: #D0D0D0;
+    font-family: 'Poppins', sans-serif;
+    font-size: 13px;
+    text-decoration: none;
+    transition: color 0.3s ease;
+}
+
+.footer a:hover {
+    color: #D8B56A;
+}
+
+/* COPYRIGHT */
+
+.footer-bottom {
+    border-top: 1px solid rgba(216, 181, 106, 0.25);
+    padding-top: 20px;
+    text-align: center;
+}
+
+.footer-bottom p {
+    color: #888888;
+    font-family: 'Poppins', sans-serif;
+    font-size: 11px;
+    margin: 0;
+}
+
+/* =====================================
+   LARGE LAPTOPS
+===================================== */
+
+@media screen and (max-width: 1200px) {
+
+    header {
+        gap: 20px;
+        padding: 12px 4%;
+    }
+
+    nav ol {
+        gap: 20px;
+    }
+
+    .footer-content {
+        gap: 40px;
+    }
+}
+
+/* =====================================
+   TABLETS
+===================================== */
+
+@media screen and (max-width: 900px) {
+
+    header {
+        flex-wrap: wrap;
+        justify-content: space-between;
+        gap: 20px;
+    }
+
+    nav {
+        order: 3;
+        width: 100%;
+    }
+
+    nav ol {
+        justify-content: center;
+        flex-wrap: wrap;
+        gap: 15px 25px;
+    }
+
+    .footer-content {
+        grid-template-columns: 1fr 1fr;
+        gap: 35px;
+    }
+
+    .footer-brand {
+        grid-column: 1 / -1;
+    }
+}
+
+/* =====================================
+   SMALL TABLETS AND LARGE PHONES
+===================================== */
+
+@media screen and (max-width: 600px) {
+
+    header {
+        padding: 18px 5%;
+        gap: 18px;
+    }
+
+    .logo h2 {
+        font-size: 24px;
+    }
+
+    nav ol {
+        justify-content: flex-start;
+        gap: 12px 20px;
+    }
+
+    nav li a {
+        font-size: 11px;
+    }
+
+    header button {
+        padding: 11px 16px;
+        font-size: 10px;
+    }
+
+    .form {
+        padding: 55px 6%;
+    }
+
+    .form-heading {
+        margin-bottom: 30px;
+    }
+
+    .form-heading h1 {
+        font-size: 26px;
+    }
+
+    .form-heading h3 {
+        font-size: 11px;
+    }
+
+    .form-heading p {
+        font-size: 13px;
+    }
+
+    .form-row {
+        grid-template-columns: 1fr;
+        gap: 0;
+    }
+
+    .form-button {
+        width: 100%;
+    }
+
+    .footer {
+        padding: 45px 6% 20px;
+    }
+
+    .footer-content {
+        grid-template-columns: 1fr 1fr;
+        gap: 30px 20px;
+    }
+
+    .footer-brand {
+        grid-column: 1 / -1;
+    }
+}
+
+/* =====================================
+   SMALL MOBILE PHONES
+===================================== */
+
+@media screen and (max-width: 400px) {
+
+    header {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 18px;
+        padding: 18px 5%;
+    }
+
+    nav {
+        order: 0;
+        width: 100%;
+    }
+
+    nav ol {
+        justify-content: flex-start;
+        gap: 10px 16px;
+    }
+
+    nav li a {
+        font-size: 10px;
+        letter-spacing: 0.5px;
+    }
+
+    header button {
+        align-self: flex-start;
+    }
+
+    .form {
+        padding: 45px 5%;
+    }
+
+    .form-heading h1 {
+        font-size: 23px;
+    }
+
+    .form-heading p {
+        font-size: 12px;
+    }
+
+    .form-group label {
+        font-size: 12px;
+    }
+
+    .form-group input,
+    .form-group select,
+    .form-group textarea {
+        font-size: 12px;
+        padding: 12px;
+    }
+
+    .footer-content {
+        grid-template-columns: 1fr;
+        gap: 25px;
+    }
+
+    .footer-brand {
+        grid-column: auto;
+    }
+
+    .footer-brand h2 {
+        font-size: 25px;
+    }
+
+    .footer-bottom p {
+        font-size: 10px;
+        line-height: 1.7;
+    }
+}
+
+/* =====================================
+   VERY SMALL SCREENS
+===================================== */
+
+@media screen and (max-width: 320px) {
+
+    .logo h2 {
+        font-size: 22px;
+    }
+
+    .logo h3 {
+        font-size: 8px;
+        letter-spacing: 2px;
+    }
+
+    nav ol {
+        gap: 10px;
+    }
+
+    nav li a {
+        font-size: 9px;
+    }
+
+    .form-heading h1 {
+        font-size: 21px;
+    }
+
+    .form-button {
+        padding: 12px 15px;
+        font-size: 11px;
+    }
+}
